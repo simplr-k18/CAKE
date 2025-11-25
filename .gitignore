@@ -1,32 +1,66 @@
-
+# ----------------------------
 # Python
-venv/
+# ----------------------------
 __pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-dist/
-build/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
 
-# Environment
-.env
-.env.local
-*.env
+# Virtual environment
+venv/
+.env/
+.venv/
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# ----------------------------
+# Chroma Vector Database
+# ----------------------------
+chroma_db/
+chroma.sqlite3
+*.bin
 
-# OS
+# ----------------------------
+# Project Data
+# ----------------------------
+data/*.pdf
+data/*.docx
+data/*.txt
+data/*.md
+data/*.csv
+
+# Allow example blank folder
+!data/.keep
+
+# ----------------------------
+# Logs & Reports
+# ----------------------------
+*.log
+evaluation_report.json
+
+# ----------------------------
+# Jupyter / IPython
+# ----------------------------
+.ipynb_checkpoints/
+
+# ----------------------------
+# OS-specific
+# ----------------------------
 .DS_Store
 Thumbs.db
 
-# Dependencies
-node_modules/
-npm-debug.log
+# ----------------------------
+# VS Code
+# ----------------------------
+.vscode/
 
-# Secrets
-secrets.json
-.credentials
+# ----------------------------
+# Build / Distribution
+# ----------------------------
+build/
+dist/
+*.egg-info/
+
+# ----------------------------
+# Test Outputs
+# ----------------------------
+test_output/
