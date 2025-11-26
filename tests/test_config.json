@@ -1,0 +1,99 @@
+{
+  "test_suite": {
+    "name": "Rishanth's Resume RAG Evaluation",
+    "version": "1.0",
+    "description": "Test cases specifically designed for data engineering resume"
+  },
+  "test_cases": [
+    {
+      "id": "test_001",
+      "category": "Skills",
+      "question": "What programming languages and tools does Rishanth know?",
+      "expected_keywords": ["sql", "python", "aws", "power bi", "tableau", "airflow"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "test_002",
+      "category": "Experience",
+      "question": "What companies has Rishanth worked for?",
+      "expected_keywords": ["baxter", "first citizens", "bank", "svb"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "test_003",
+      "category": "Achievements",
+      "question": "What are the main cost savings Rishanth achieved?",
+      "expected_keywords": ["300k", "500k", "savings", "cost", "automated"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "test_004",
+      "category": "Projects",
+      "question": "Tell me about the Customer 360 project",
+      "expected_keywords": ["customer", "360", "unified", "bank", "platform"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "test_005",
+      "category": "Scale",
+      "question": "What scale of data has Rishanth worked with?",
+      "expected_keywords": ["billion", "million", "records", "500m", "sla"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "test_006",
+      "category": "Technical",
+      "question": "What cloud platforms and data tools does Rishanth have experience with?",
+      "expected_keywords": ["aws", "s3", "glue", "athena", "starburst", "snowflake"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "test_007",
+      "category": "Leadership",
+      "question": "What leadership or stakeholder management experience does Rishanth have?",
+      "expected_keywords": ["stakeholder", "c-suite", "teams", "interviewed", "led"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "test_008",
+      "category": "Industry",
+      "question": "What industries has Rishanth worked in?",
+      "expected_keywords": ["banking", "healthcare", "financial", "medical"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "test_009",
+      "category": "Data Architecture",
+      "question": "What data architecture patterns and methodologies does Rishanth know?",
+      "expected_keywords": ["data lake", "warehouse", "modeling", "dimensional", "3nf"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "test_010",
+      "category": "Impact",
+      "question": "What was the business impact of Rishanth's work at Baxter?",
+      "expected_keywords": ["procurement", "automation", "reporting", "40%", "97%"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "test_011",
+      "category": "Complex",
+      "question": "Compare Rishanth's work at Baxter versus First Citizens Bank",
+      "expected_keywords": ["baxter", "bank", "procurement", "customer", "different"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "test_012",
+      "category": "Education",
+      "question": "What is Rishanth's educational background?",
+      "expected_keywords": ["university", "bachelor", "technology", "electronics", "computer"],
+      "difficulty": "easy"
+    }
+  ],
+  "evaluation_criteria": {
+    "relevance_threshold": 0.35,
+    "pass_threshold": 0.65,
+    "max_latency_ms": 5000,
+    "min_retrieval_score": 0.4
+  }
+}
